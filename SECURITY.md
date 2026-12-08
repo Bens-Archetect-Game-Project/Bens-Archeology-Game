@@ -7,7 +7,7 @@ adding support to the features you love
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 0.1PA   | :white_check_mark: |
+| 0.1PA   | :x:                |
 
 
 ## Reporting a Vulnerability

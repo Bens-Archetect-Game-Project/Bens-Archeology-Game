@@ -1,4 +1,8 @@
 # Security Policy
+## Our Security and Community Guidelines
+1. Please don't disrespect any of our staff.
+2. Keep it PG-13
+3. Do not be rude
 
 ## Supported Versions
 Since the game is in a Pre-Alpha development stage there isn't
